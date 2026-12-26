@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Phase 1 Prototype Network Security Policy:
+  Android 9+ blocks plain HTTP/WebSocket traffic by default, and <domain-config>
+  does not support dynamic private LAN IP ranges (192.168.x.x / 10.x.x.x).
+  Cleartext is permitted here strictly for offline local Wi-Fi relay testing
+  (HTTP/WS traffic is unencrypted at the app layer; protect Wi-Fi with WPA2/WPA3).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

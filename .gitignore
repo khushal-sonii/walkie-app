@@ -1,0 +1,23 @@
+# Node.js server
+server/node_modules/
+server/uploads/
+server/data/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+.idea/
+android/local.properties
+*.iml
+*.apk
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local-only scripts & documentation
+Walkie_Link_Complete_Project_Documentation.md
+install.bat
